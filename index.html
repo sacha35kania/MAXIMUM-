@@ -28,20 +28,20 @@
     .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;min-height:190px;transition:.2s;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 8px 24px #1d3b6808}
     .category:hover{transform:translateY(-4px);box-shadow:0 16px 32px #1d3b6814;border-color:#bfd4fa}.cat-icon{width:55px;height:55px;border-radius:16px;background:var(--pale);display:grid;place-items:center;font-size:27px;margin-bottom:18px}
     .category h3{font-size:19px;margin:0 0 8px}.category p{font-size:14px;color:var(--muted);margin:0 0 16px;line-height:1.5}.category b{color:var(--blue);font-size:13px;margin-top:auto}
-    .benefits{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:25px 0}.benefit{display:flex;gap:13px;align-items:center}.benefit i{font-style:normal;font-size:23px;background:var(--pale);width:48px;height:48px;border-radius:14px;display:grid;place-items:center}.benefit strong{display:block;font-size:14px}.benefit small{color:var(--muted);font-size:12px}
+    .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.service-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 24px #1d3b6808}.service-card .cat-icon{margin-bottom:12px}.service-card h3{font-size:18px;margin:0 0 8px}.service-card p{font-size:14px;color:var(--muted);line-height:1.55;margin:0 0 14px}.service-card a{color:var(--blue);font-weight:800;font-size:13px}.service-area{margin-top:20px;padding:18px 20px;border-radius:16px;background:#eaf2ff;color:#24436f;line-height:1.55;font-size:14px}.service-area strong{color:#0b4ecb}.benefits{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:25px 0}.benefit{display:flex;gap:13px;align-items:center}.benefit i{font-style:normal;font-size:23px;background:var(--pale);width:48px;height:48px;border-radius:14px;display:grid;place-items:center}.benefit strong{display:block;font-size:14px}.benefit small{color:var(--muted);font-size:12px}
     .empty{background:#fff;border:1px dashed #bfd0e8;border-radius:20px;padding:30px;text-align:center;color:var(--muted)}.empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:7px}
     .contact{background:#0b347f;color:#fff;border-radius:26px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{margin:0 0 8px;font-size:27px}.contact p{margin:0;color:#d5e3ff;line-height:1.5}.contact .secondary{white-space:nowrap}
     footer{padding:30px 0;color:#718096;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:var(--blue)}
     .notice{font-size:12px;color:#8a98ad;text-align:center;margin-top:12px}
     @media(max-width:850px){.head{gap:14px}nav{gap:12px}.search{min-width:140px}.hero-inner{grid-template-columns:1fr .75fr}.hero-art{min-height:250px}}
-    @media(max-width:650px){.wrap{width:min(100% - 28px,560px)}.top .wrap{justify-content:center;text-align:center}.head{height:auto;min-height:70px;flex-wrap:wrap;padding:12px 0;gap:12px}.logo{font-size:26px}nav{order:3;width:100%;overflow:auto;padding:5px 0 2px;gap:20px}nav a{white-space:nowrap}.search{flex:1;min-width:0;margin-left:auto}.cart{padding:11px 12px}.hero{padding:42px 0 35px}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:190px}.hero-mark strong{font-size:52px}.hero-art:before{width:160px;height:160px}.hero-art:after{width:205px;height:205px}h1{letter-spacing:-1.7px}.lead{font-size:15px}.section{padding:42px 0}.section h2{font-size:27px}.categories{grid-template-columns:1fr;gap:12px}.category{min-height:0;padding:20px}.cat-icon{margin-bottom:12px}.benefit-grid{grid-template-columns:1fr;gap:15px}.contact{padding:25px;display:block}.contact .secondary{margin-top:18px}.section-head{display:block}.section-head p{margin-top:7px}}
+    @media(max-width:650px){.wrap{width:min(100% - 28px,560px)}.top .wrap{justify-content:center;text-align:center}.head{height:auto;min-height:70px;flex-wrap:wrap;padding:12px 0;gap:12px}.logo{font-size:26px}nav{order:3;width:100%;overflow:auto;padding:5px 0 2px;gap:20px}nav a{white-space:nowrap}.search{flex:1;min-width:0;margin-left:auto}.cart{padding:11px 12px}.hero{padding:42px 0 35px}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:190px}.hero-mark strong{font-size:52px}.hero-art:before{width:160px;height:160px}.hero-art:after{width:205px;height:205px}h1{letter-spacing:-1.7px}.lead{font-size:15px}.section{padding:42px 0}.section h2{font-size:27px}.categories{grid-template-columns:1fr;gap:12px}.category{min-height:0;padding:20px}.cat-icon{margin-bottom:12px}.benefit-grid{grid-template-columns:1fr;gap:15px}.service-grid{grid-template-columns:1fr}.contact{padding:25px;display:block}.contact .secondary{margin-top:18px}.section-head{display:block}.section-head p{margin-top:7px}}
   </style>
 </head>
 <body>
   <div class="top"><div class="wrap"><span>MAXIMUM+ — товари для дому та ремонту</span><span>Продаж товарів зі власного складу</span></div></div>
   <header><div class="wrap head">
     <a class="logo" href="#" aria-label="MAXIMUM+ головна">MAXIMUM<span>+</span></a>
-    <nav aria-label="Головна навігація"><a href="#categories">Категорії</a><a href="#advantages">Переваги</a><a href="#contacts">Контакти</a></nav>
+    <nav aria-label="Головна навігація"><a href="#categories">Категорії</a><a href="#services">Послуги</a><a href="#advantages">Переваги</a><a href="#contacts">Контакти</a></nav>
     <label class="search" aria-label="Пошук товарів">⌕ <input id="search" type="search" placeholder="Пошук товарів..." /></label>
     <button class="cart" id="cartButton" type="button">Кошик <span id="cartCount">0</span></button>
   </div></header>
@@ -61,13 +61,23 @@
         <a class="category" href="#catalog" data-search="побутова техніка холодильник пральна машина техніка"><div class="cat-icon">🏠</div><h3>Побутова техніка</h3><p>Техніка та корисні рішення для щоденного комфорту.</p><b>Переглянути →</b></a>
       </div>
     </div></section>
+    <section class="section" id="services"><div class="wrap">
+      <div class="section-head"><div><h2>ПОСЛУГИ ТА МАЙСТРИ</h2><p>Допоможемо з монтажем, підключенням і ремонтом</p></div></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="cat-icon">🚿</div><h3>Сантехнічні роботи</h3><p>Монтаж змішувачів, раковин, унітазів, бойлерів і труб. Усунення протікань та інші сантехнічні роботи.</p><a href="#contacts">Замовити послугу →</a></article>
+        <article class="service-card"><div class="cat-icon">⚡</div><h3>Електромонтажні роботи</h3><p>Монтаж розеток, вимикачів, освітлення, автоматів та електропроводки.</p><a href="#contacts">Замовити послугу →</a></article>
+        <article class="service-card"><div class="cat-icon">🧺</div><h3>Підключення побутової техніки</h3><p>Встановлення та підключення пральних і посудомийних машин, бойлерів та іншої побутової техніки.</p><a href="#contacts">Замовити послугу →</a></article>
+        <article class="service-card"><div class="cat-icon">🛠️</div><h3>Ремонт та обслуговування</h3><p>Діагностика, дрібний ремонт і технічне обслуговування обладнання та домашніх систем.</p><a href="#contacts">Замовити послугу →</a></article>
+      </div>
+      <div class="service-area"><strong>Де працюємо:</strong> місто Миколаїв та найближчі населені пункти. Замовлення виконують власні майстри та перевірені партнерські спеціалісти. Вартість виїзду й робіт узгоджується індивідуально до початку виконання.</div>
+    </div></section>
     <section class="benefits" id="advantages"><div class="wrap benefit-grid">
       <div class="benefit"><i>📦</i><div><strong>Власний склад</strong><small>Товари з нашого складу</small></div></div>
       <div class="benefit"><i>🛒</i><div><strong>Зручне замовлення</strong><small>Простий шлях до покупки</small></div></div>
       <div class="benefit"><i>🤝</i><div><strong>Підтримка покупців</strong><small>Допомога з вибором товару</small></div></div>
     </div></section>
     <section class="section" id="catalog"><div class="wrap"><div class="section-head"><div><h2>Каталог товарів</h2><p>Тут з’являться актуальні товари з вашого складу</p></div></div><div class="empty"><strong>Каталог готується до наповнення</strong>Після підготовки товарних даних додамо фото, описи, ціни та наявність.</div></div></section>
-    <section class="section" id="contacts"><div class="wrap"><div class="contact"><div><h2>Потрібна допомога з вибором?</h2><p>Зв’яжіться з нами — допоможемо знайти потрібний товар.</p></div><a class="secondary" href="mailto:">Написати нам</a></div><p class="notice">Контактні дані та умови доставки будуть додані перед запуском магазину.</p></div></section>
+    <section class="section" id="contacts"><div class="wrap"><div class="contact"><div><h2>Потрібен товар або майстер?</h2><p>MAXIMUM+ допоможе з покупкою та організацією послуг у Миколаєві й поруч.</p></div><a class="secondary" href="mailto:">Написати нам</a></div><p class="notice">Контактні дані та умови доставки будуть додані перед запуском магазину.</p></div></section>
   </main>
   <footer><div class="wrap foot"><span><strong>MAXIMUM+</strong> · Товари для дому та ремонту</span><span>© <span id="year"></span> MAXIMUM+. Усі права захищені.</span></div></footer>
   <script>
